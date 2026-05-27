@@ -1,0 +1,12 @@
+[
+{"employee_id": 101, "first_name": "Raj", "last_name": "Sharma", "department": "Sales", "hire_date": "2020-01-15", "position": "Senior Executive"},
+{"employee_id": 102, "first_name": "Priya", "last_name": "Verma", "department": "Marketing", "hire_date": "2019-03-20", "position": "Manager"},
+{"employee_id": 103, "first_name": "Amit", "last_name": "Patel", "department": "IT", "hire_date": "2021-06-10", "position": "Developer"},
+{"employee_id": 104, "first_name": "Neha", "last_name": "Singh", "department": "HR", "hire_date": "2018-11-05", "position": "HR Generalist"},
+{"employee_id": 105, "first_name": "Vikram", "last_name": "Reddy", "department": "Sales", "hire_date": "2022-02-01", "position": "Executive"},
+{"employee_id": 106, "first_name": "Deepa", "last_name": "Nair", "department": "IT", "hire_date": "2020-08-12", "position": "Senior Developer"},
+{"employee_id": 107, "first_name": "Sanjay", "last_name": "Joshi", "department": "Finance", "hire_date": "2017-04-18", "position": "Finance Manager"},
+{"employee_id": 108, "first_name": "Anjali", "last_name": "Gupta", "department": "Marketing", "hire_date": "2021-09-25", "position": "Executive"},
+{"employee_id": 109, "first_name": "Rakesh", "last_name": "Mehta", "department": "Sales", "hire_date": "2019-12-01", "position": "Regional Manager"},
+{"employee_id": 110, "first_name": "Pooja", "last_name": "Desai", "department": "HR", "hire_date": "2022-07-14", "position": "Recruiter"}
+]
